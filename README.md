@@ -1,6 +1,6 @@
 # Fullstack interview questions
 
-Questions a fullstack developer is asked at each stage of the hiring process, from the recruiter screen to the offer. Every question links to the article on [Sobesly](https://sobesly.ru/en/) that answers it: what a strong answer sounds like and where candidates trip.
+Questions a fullstack developer is asked at each stage of the hiring process, from the recruiter screen to the offer. Under each article of [Sobesly](https://sobesly.ru/en/) are the questions it answers: what a strong answer sounds like and where candidates trip.
 
 1130 questions, 55 articles. Russian: [README.ru.md](README.ru.md).
 
